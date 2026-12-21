@@ -14,7 +14,7 @@ This repository is for **reporting problems, suggesting features and following r
 
 ## Download
 
-Get the latest version from **[gettrawler.app](https://gettrawler.app)**, or from the [Releases](../../releases) page. Trawler is free for 7 days with every feature, then needs a licence or a subscription: see [pricing](https://gettrawler.app/#pricing).
+Get the latest version from **[gettrawler.app](https://gettrawler.app)**, or from the [Releases](https://github.com/Norvarch/Trawler-app/releases) page. Trawler is free for 7 days with every feature, then needs a licence or a subscription: see [pricing](https://gettrawler.app/#pricing).
 
 Trawler Lite is on the [Mac App Store](https://apps.apple.com/app/id6839450548).
 
@@ -22,7 +22,7 @@ Needs macOS 14 or later.
 
 ## Report a problem or suggest a feature
 
-[Open an issue](../../issues/new/choose) and pick a form. Before you post:
+[Open an issue](https://github.com/Norvarch/Trawler-app/issues/new/choose) and pick a form. Before you post:
 
 - **Search existing issues first.** If yours is there, add a 👍 instead of a new issue.
 - **Leave out anything private.** Issues are public. Don't paste file names, folder paths, network addresses, licence keys or email addresses. Write `~/Documents/…/report.pdf` instead of the real path.
