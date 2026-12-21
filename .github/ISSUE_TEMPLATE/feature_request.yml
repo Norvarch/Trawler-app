@@ -1,0 +1,25 @@
+name: Suggest a feature
+description: An idea that would make Trawler better for you.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing issues first. If your idea is there, add a 👍, which helps decide what comes next.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the job, not just the button. "I want to find every photo from one trip across two drives" helps more than "add a date filter".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you'd like Trawler to do it, if you have an idea.
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+      description: Another app, a workaround, or not at all.

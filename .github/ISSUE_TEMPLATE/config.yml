@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help pages
+    url: https://gettrawler.app/support/
+    about: How-tos and answers to common questions.
+  - name: Billing, licence keys and private questions
+    url: https://gettrawler.app/support/
+    about: Email support@gettrawler.app. Please don't post licence keys or receipts here.

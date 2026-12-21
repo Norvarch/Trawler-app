@@ -1,0 +1,64 @@
+name: Report a problem
+description: Something in Trawler doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. **Issues are public:** please leave out file names, folder paths, network addresses, licence keys and email addresses. Write `~/Documents/…/report.pdf` instead of the real path.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Search for …
+        2. Click …
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Trawler version
+      description: Trawler › About Trawler.
+      placeholder: "1.1.1 (28)"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Trawler (from gettrawler.app)
+        - Trawler Lite (Mac App Store)
+        - Trawler for iPhone or iPad
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where are the files?
+      multiple: true
+      options:
+        - On the Mac's own disk
+        - External drive
+        - Network share or NAS
+        - iCloud Drive or another cloud folder
+        - Not about files
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots help. Blur or crop out anything private first.
