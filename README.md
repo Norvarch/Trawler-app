@@ -12,6 +12,29 @@ Trawler finds any file on your Mac as you type, like Everything does on Windows.
 
 This repository is for **reporting problems, suggesting features and following releases**. Trawler itself is closed source, so there's no code here.
 
+<p align="center"><a href="listing-pictures/01-as-you-type.jpg"><img src="listing-pictures/01-as-you-type.jpg" width="800" alt="Trawler listing every match as you type"></a></p>
+
+<p align="center">
+  <a href="listing-pictures/02-every-drive.jpg"><img src="listing-pictures/02-every-drive.jpg" width="32%" alt="One search across this Mac, external drives and a NAS"></a>
+  <a href="listing-pictures/03-text-inside.jpg"><img src="listing-pictures/03-text-inside.jpg" width="32%" alt="Searching for text inside PDFs, Word documents and more"></a>
+  <a href="listing-pictures/04-thumbnails.jpg"><img src="listing-pictures/04-thumbnails.jpg" width="32%" alt="Search results as thumbnails"></a>
+</p>
+
+<details>
+<summary>More screenshots</summary>
+<br>
+<p align="center">
+  <a href="listing-pictures/05-search-language.jpg"><img src="listing-pictures/05-search-language.jpg" width="48%" alt="A search for invoices that are PDFs from this year"></a>
+  <a href="listing-pictures/06-duplicates.jpg"><img src="listing-pictures/06-duplicates.jpg" width="48%" alt="Finding duplicate files by name, size or identical content"></a>
+  <a href="listing-pictures/07-batch-rename.jpg"><img src="listing-pictures/07-batch-rename.jpg" width="48%" alt="Renaming many files at once, with a preview of every new name"></a>
+  <a href="listing-pictures/08-quick-search.jpg"><img src="listing-pictures/08-quick-search.jpg" width="48%" alt="The quick search bar, opened with one shortcut from any app"></a>
+  <a href="listing-pictures/09-file-history.jpg"><img src="listing-pictures/09-file-history.jpg" width="48%" alt="Added, renamed and moved files in one list"></a>
+  <a href="listing-pictures/10-largest-files.jpg"><img src="listing-pictures/10-largest-files.jpg" width="48%" alt="Files over 500 MB, the largest first"></a>
+  <a href="listing-pictures/11-unplugged-drive.jpg"><img src="listing-pictures/11-unplugged-drive.jpg" width="48%" alt="Searching an unplugged drive with a file list made of it first"></a>
+  <a href="listing-pictures/12-iphone.jpg"><img src="listing-pictures/12-iphone.jpg" width="48%" alt="Searching a Mac’s files on an iPhone"></a>
+</p>
+</details>
+
 ## Download
 
 Get the latest version from **[gettrawler.app](https://gettrawler.app)**, or from the [Releases](https://github.com/Norvarch/Trawler-app/releases) page. Trawler is free for 7 days with every feature, then needs a licence or a subscription: see [pricing](https://gettrawler.app/#pricing).
